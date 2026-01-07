@@ -25,6 +25,27 @@ body{
   color: white;
   text-transform: capitalize;
   cursor: pointer;
+  border: 1px solid #FD6E0A;
+}
+.btn:hover{
+  background-color: white;
+  color: #FD6E0A;
+  border: 1px solid #FD6E0A;
+  transition: all;
+}
+.section_heading{
+  max-width: 827px;
+  text-align: center;
+}
+.section_heading h2{
+  font-size: 35px;
+  margin-bottom: 30px;
+}
+.section_heading p{
+  font-size: 18px;
+  margin-bottom: 30px;
+  line-height: 30px;
+  color: #757575;
 }
 /* main style */
 .logo h2{
@@ -94,4 +115,34 @@ nav .menu a{
 #banner .banner-image img{
   max-width: 585px;
   vertical-align: middle;
+}
+
+#about{
+  padding-top: 130px;
+
+}
+#about .about_container{
+  width: 71%;
+  max-width: 1140px;
+  margin: 0 auto;
+  background-color: #FFF8F3;
+  padding: 131px 156px;
+  text-align: center;
+}
+#about .about_container .about_info{
+  display: flex;
+  justify-content: space-around;
+}
+.about_info .info_card p{
+  font-size: 20px;
+  font-weight: 400;
+  line-height: 30px;
+  color: #757575;
+}
+.about_info .info_card h4{
+  font-style: Bold;
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 30px;
+  color: #474747;
 }
